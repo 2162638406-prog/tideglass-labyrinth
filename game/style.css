@@ -1,0 +1,26 @@
+/* Tideglass Labyrinth page shell: the game itself is one canvas, centred on a
+   deep-sea backdrop so it reads as a framed cabinet on any desktop size. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(1100px 620px at 50% -10%, #173a4d 0%, #0a1c2b 55%, #05101c 100%);
+  color: #dceef2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: 100vh;
+  border-radius: 14px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(140, 220, 230, 0.22);
+  background: #071521;
+  cursor: crosshair;
+}
+#fallback { display: none; line-height: 1.5; text-align: center; }
+noscript + #fallback { display: block; }
